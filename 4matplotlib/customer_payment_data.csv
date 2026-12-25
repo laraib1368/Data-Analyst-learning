@@ -1,0 +1,11 @@
+Customer ID,Customer Name,Amount,Payment Mode,City
+C001,Ali,2500,JazzCash,Faisalabad
+C002,Ayesha,1800,EasyPaisa,Lahore
+C003,Hamza,3200,Card,Islamabad
+C004,Sara,950,JazzCash,Karachi
+C005,Usman,4100,EasyPaisa,Faisalabad
+C006,Hira,2750,Card,Multan
+C007,Bilal,1500,JazzCash,Lahore
+C008,Maham,3600,Card,Islamabad
+C009,Ahmed,2200,EasyPaisa,Karachi
+C010,Zoya,5000,Card,Faisalabad
